@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bluebakery</title>
+  <meta name="description" content="Cafetería de barrio en Jesús, València. Desayunos, meriendas y buen café desde las 6:30.">
+  <link rel="icon" href="img/markb.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="h">
+  <div class="top">
+    <header>
+      <a class="logo" href="#inicio" aria-label="Bluebakery, inicio">
+        <img class="m" data-im="mark" alt="">
+        <img class="w" data-im="word" alt="Bluebakery">
+      </a>
+      <nav>
+        <a href="#inicio" data-n="inicio">Inicio</a>
+        <a href="#desayunos" data-n="carta">Carta</a>
+        <a href="#nosotros" data-n="nosotros">Nosotros</a>
+      </nav>
+      <div class="lang" aria-label="Idioma">
+        <a href="#" aria-current="true" lang="es" onclick="return false">Español</a>
+        <span aria-hidden="true">|</span>
+        <a href="#" lang="en" onclick="return false">English</a>
+      </div>
+    </header>
+    <div id="hh" hidden class="band">
+      <div class="hd">
+        <h1 id="bt">Carta</h1>
+        <div class="tabs" id="tb"></div>
+      </div>
+    </div>
+  </div>
+  <main id="m"></main>
+  <footer id="ft" hidden>
+    <a class="logo" href="#inicio" aria-label="Bluebakery, inicio">
+      <img class="m" data-im="markb" alt="">
+      <img class="w" data-im="wordb" alt="Bluebakery">
+    </a>
+    <span>© <span id="yr"></span> Bluebakery · Jesús, València</span>
+    <span class="fl2">
+      <a href="tel:+34600337182">600 33 71 82</a>
+      <a href="https://www.instagram.com/bluebakery.laraiosa/" target="_blank" rel="noopener">Instagram</a>
+    </span>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
